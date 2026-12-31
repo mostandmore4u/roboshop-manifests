@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: shipping
-  namespace: roboshop-sit
+  namespace: roboshop-uat
 data:
   CART_ENDPOINT: "cart:8080"
   DB_HOST: "mysql"
@@ -11,7 +11,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: shipping
-  namespace: roboshop-sit
+  namespace: roboshop-uat
   # labels related to deployment resource
   labels:
     project: roboshop
